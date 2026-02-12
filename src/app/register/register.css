@@ -1,0 +1,204 @@
+/* Page background */
+.register-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa, #e4ecf5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Registration card */
+.register-card {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 12px;
+  width: 380px;
+  max-height: 92vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  color: #333;
+}
+
+/* Title */
+.register-card h1 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 6px;
+  color: #2a2a2a;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+/* Professional Field Headings */
+.register-card label {
+  font-size: 14px;
+  color: #1f2937;        /* darker professional text */
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+  letter-spacing: 0.3px;
+}
+
+/* Optional: subtle spacing between fields */
+.field-title {
+  margin-top: 6px;
+}
+
+/* Inputs */
+.register-card input,
+.register-card select {
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  border: 1px solid #dcdcdc;
+  background: #f9f9f9;
+  color: #333;
+  font-size: 13px;
+}
+
+/* Focus effect */
+.register-card input:focus,
+.register-card select:focus {
+  border-color: #2a6fd6;
+  background: #fff;
+  box-shadow: 0 0 5px rgba(42,111,214,0.3);
+  outline: none;
+}
+
+/* Captcha */
+.captcha-box {
+  background: #f1f3f6;
+  border: 1px solid #dcdcdc;
+  padding: 8px;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  color: #000;
+}
+
+/* Terms same line */
+.terms-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  margin-bottom: 18px;
+  color: #444;
+}
+
+.terms-box input {
+  width: auto;
+  margin: 0;
+}
+
+.terms-box a {
+  color: #2a6fd6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.terms-box a:hover {
+  text-decoration: underline;
+}
+
+/* Button */
+.register-card button {
+  width: 100%;
+  padding: 12px;
+  background: #2a6fd6;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-card button:hover {
+  background: #1f57a8;
+}
+
+/* Login link */
+.login-link {
+  text-align: center;
+  margin-top: 14px;
+  font-size: 13px;
+}
+
+.login-link a {
+  color: #2a6fd6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Main title */
+.register-card h1 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  color: #1e3a8a;        /* professional blue */
+  margin-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+
+/* Subtitle */
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 22px;
+}
+
+/* Terms section */
+.terms-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #374151;
+  margin-bottom: 18px;
+}
+
+.terms-box input {
+  width: auto;
+  margin: 0;
+}
+
+.terms-box a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.terms-box a:hover {
+  text-decoration: underline;
+}
+
+/* Bottom login text */
+.login-link {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.login-link a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}

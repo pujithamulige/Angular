@@ -1,0 +1,53 @@
+<div class="register-container">
+  <div class="register-card">
+
+    <h1>Create Account</h1>
+    <p class="subtitle">Register to continue</p>
+
+    <label>Full Name</label>
+    <input type="text" [(ngModel)]="name" />
+
+    <label>Email Address</label>
+    <input type="email" [(ngModel)]="email" />
+
+    <label>Date of Birth</label>
+    <input type="date" [(ngModel)]="dob" />
+
+    <label>Gender</label>
+    <select [(ngModel)]="gender">
+      <option value="">Select Gender</option>
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+    </select>
+
+    <label>Area / Location</label>
+    <input type="text" [(ngModel)]="area" />
+
+    <label>Profile Photo</label>
+    <input type="file" (change)="onFileSelected($event)" />
+
+    <label>Password</label>
+    <input type="password" [(ngModel)]="password" />
+
+    <label>Captcha</label>
+    <div class="captcha-box">{{ captcha }}</div>
+    <input type="text" placeholder="Enter Captcha" [(ngModel)]="enteredCaptcha" />
+
+    <!-- Terms in same line -->
+    <div class="terms-box">
+      <input type="checkbox" [(ngModel)]="acceptedTerms" />
+      <span>
+        I agree to the
+        <a routerLink="/terms">Terms & Conditions</a>
+      </span>
+    </div>
+
+    <button (click)="register()">Register</button>
+
+    <p class="login-link">
+      Already have an account? <a routerLink="/">Login</a>
+    </p>
+
+  </div>
+</div>

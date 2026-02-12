@@ -1,0 +1,23 @@
+<div class="login-container">
+  <div class="login-card">
+
+    <h1 class="title">Login</h1>
+    <p class="subtitle">Welcome back! Please enter your details</p>
+
+    <label>Email Address</label>
+    <input type="email" [(ngModel)]="email" placeholder="Enter your email" />
+
+    <label>Password</label>
+    <input type="password" [(ngModel)]="password" placeholder="Enter your password" />
+
+    <button (click)="login()">Login</button>
+
+    <p class="error" *ngIf="errorMessage">{{ errorMessage }}</p>
+
+    <p class="register-link">
+      Don't have an account?
+      <a routerLink="/register">Create Account</a>
+    </p>
+
+  </div>
+</div>
